@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sambalicious – Sambal Rumahan Super Pedas Enak</title>
+  <meta name="description" content="Sambalicious: sambal rumahan ayam suir, cakalang, cumi, dan teri. Pilih ukuran dan tingkat pedas favoritmu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="home">
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="logo" href="#home">Sambal<span>icious</span></a>
+      <nav aria-label="Menu utama">
+        <a href="#katalog">Katalog</a>
+        <a href="#kenapa">Kenapa Kami</a>
+        <a href="#cara-pesan">Cara Pesan</a>
+        <a class="nav-btn" href="#katalog">Belanja</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero">
+
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="sticker"> Dibuat batch kecil, rasa besar!</p>
+        <h1>Pedasnya<br><em>bikin nagih</em>,<br>enaknya bikin <u>nambah</u>.</h1>
+        <p class="lead">Sambal ayam suir, cakalang, cumi, dan teri. Semuanya rumahan, tanpa pengawet buatan, dan siap menemani nasi hangatmu.</p>
+        <div class="hero-cta">
+          <a class="btn btn-main" href="#katalog">Lihat Katalog</a>
+          <a class="btn btn-ghost" href="#cara-pesan">Cara Pesan</a>
+        </div>
+        <ul class="stats">
+          <li><b>4</b> varian sambal</li>
+          <li><b>3</b> level pedas</li>
+          <li><b>0</b> pengawet buatan</li>
+        </ul>
+      </div>
+
+      <div class="hero-photo">
+        <div class="frame">
+          <img src="paketbundling.jpg" alt="Paket bundling sambal Sambalicious">
+        </div>
+        <span class="badge b1">Rumahan</span>
+        <span class="badge b2">Tanpa pengawet</span>
+      </div>
+    </div>
+
+    <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,64 C240,128 480,0 720,48 C960,96 1200,128 1440,40 L1440,120 L0,120 Z" fill="#FFF6E5"/>
+    </svg>
+  </section>
+
+  <!-- ========== MARQUEE ========== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>SAMBAL AYAM SUIR</span><span>SAMBAL CAKALANG</span><span>SAMBAL CUMI</span><span>SAMBAL TERI</span><span>RUMAHAN</span><span>PEDAS NAGIH</span>
+      <span>SAMBAL AYAM SUIR</span><span>SAMBAL CAKALANG</span><span>SAMBAL CUMI</span><span>SAMBAL TERI</span><span>RUMAHAN</span><span>PEDAS NAGIH</span>
+    </div>
+  </div>
+
+  <!-- ========== KATALOG ========== -->
+  <main id="katalog" class="katalog">
+    <div class="wrap">
+      <h2 class="judul">Katalog <span>Sambalicious</span></h2>
+      <p class="sub">Pilih ukuran dan tingkat pedas favoritmu. Filter bekerja langsung tanpa reload!</p>
+
+      <!-- Filter (radio button + CSS :has) -->
+      <div class="filters">
+        <fieldset>
+          <legend>Pilih ukuran</legend>
+          <input type="radio" name="ukuran" id="u-all" checked><label for="u-all">Semua</label>
+          <input type="radio" name="ukuran" id="u-75"><label for="u-75">75 g</label>
+          <input type="radio" name="ukuran" id="u-100"><label for="u-100">100 g</label>
+          <input type="radio" name="ukuran" id="u-150"><label for="u-150">150 g</label>
+          <input type="radio" name="ukuran" id="u-200"><label for="u-200">200 g</label>
+        </fieldset>
+        <fieldset>
+          <legend>Tingkat pedas</legend>
+          <input type="radio" name="pedas" id="p-all" checked><label for="p-all">Semua</label>
+          <input type="radio" name="pedas" id="p-sedang"><label for="p-sedang"> Sedang</label>
+          <input type="radio" name="pedas" id="p-pedas"><label for="p-pedas"> Pedas</label>
+          <input type="radio" name="pedas" id="p-sangat"><label for="p-sangat"> Sangat pedas</label>
+        </fieldset>
+
+        <!-- ========== GRID PRODUK ========== -->
+        <section class="grid" aria-label="Daftar produk">
+
+          <!-- 1. Sambal Ayam Suir 75 g -->
+          <article class="card" data-ukuran="75" data-bahan="ayam" data-pedas="sedang">
+            <div class="foto">
+              <img src="ayamsuir.jpg" alt="Kemasan Sambal Ayam Suir" loading="lazy">
+              <span class="tag">Sambal 75 g</span>
+            </div>
+            <div class="isi">
+              <h3>Sambal Ayam Suir</h3>
+              <p class="meta"><span>Bahan: Ayam</span><span>75 g</span></p>
+              <div class="spice level-2" aria-label="Tingkat pedas: Sedang">
+                <i></i><i></i><i></i><i></i>
+                <span>Sedang</span>
+              </div>
+              <p class="desc">Suiran ayam gurih dimasak dengan cabai rawit, daun jeruk, dan bawang. Cocok jadi lauk utama.</p>
+              <div class="pair">
+                <b>Cocok dimakan dengan:</b>
+                <ul><li>Nasi putih hangat</li><li>Telur dadar</li><li>Lalapan</li></ul>
+                <p>Sudah berlauk ayam, jadi cukup dimakan dengan nasi hangat dan telur.</p>
+              </div>
+              <div class="beli">
+                <span class="harga">Rp20.000</span>
+                <a href="https://wa.me/6282166689995?text=Halo%20Sambalicious%2C%20saya%20mau%20pesan%20Sambal%20Ayam%20Suir%20(75%20g)." target="_blank" rel="noopener">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Sambal Cakalang 75 g -->
+          <article class="card" data-ukuran="75" data-bahan="cakalang" data-pedas="sedang">
+            <div class="foto">
+              <img src="cakalang.jpg" alt="Kemasan Sambal Cakalang" loading="lazy">
+              <span class="tag">Sambal 75 g</span>
+            </div>
+            <div class="isi">
+              <h3>Sambal Cakalang</h3>
+              <p class="meta"><span>Bahan: Cakalang</span><span>75 g</span></p>
+              <div class="spice level-2" aria-label="Tingkat pedas: Sedang">
+                <i></i><i></i><i></i><i></i>
+                <span>Sedang</span>
+              </div>
+              <p class="desc">Daging ikan cakalang suwir berpadu cabai rawit dan rempah. Gurih, harum, dan kaya rempah.</p>
+              <div class="pair">
+                <b>Cocok dimakan dengan:</b>
+                <ul><li>Nasi putih hangat</li><li>Singkong rebus</li><li>Lalapan</li></ul>
+                <p>Makan bersama nasi atau singkong rebus untuk menyeimbangkan pedasnya.</p>
+              </div>
+              <div class="beli">
+                <span class="harga">Rp24.000</span>
+                <a href="https://wa.me/6282166689995?text=Halo%20Sambalicious%2C%20saya%20mau%20pesan%20Sambal%20Cakalang%20(75%20g)." target="_blank" rel="noopener">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Sambal Cumi 75 g -->
+          <article class="card" data-ukuran="75" data-bahan="cumi" data-pedas="pedas">
+            <div class="foto">
+              <img src="cumi.jpg" alt="Kemasan Sambal Cumi" loading="lazy">
+              <span class="tag">Sambal 75 g</span>
+            </div>
+            <div class="isi">
+              <h3>Sambal Cumi</h3>
+              <p class="meta"><span>Bahan: Cumi</span><span>75 g</span></p>
+              <div class="spice level-3" aria-label="Tingkat pedas: Pedas">
+                <i></i><i></i><i></i><i></i>
+                <span>Pedas</span>
+              </div>
+              <p class="desc">Cumi segar ditumis dengan cabai rawit dan bawang putih. Gurih dan sedikit manis.</p>
+              <div class="pair">
+                <b>Cocok dimakan dengan:</b>
+                <ul><li>Nasi putih hangat</li><li>Telur dadar</li><li>Lalapan</li></ul>
+                <p>Rasa gurih laut paling pas dengan nasi hangat dan telur.</p>
+              </div>
+              <div class="beli">
+                <span class="harga">Rp22.000</span>
+                <a href="https://wa.me/6282166689995?text=Halo%20Sambalicious%2C%20saya%20mau%20pesan%20Sambal%20Cumi%20(75%20g)." target="_blank" rel="noopener">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Sambal Teri 75 g -->
+          <article class="card" data-ukuran="75" data-bahan="teri" data-pedas="sangat">
+            <div class="foto">
+              <img src="teri.webp" alt="Kemasan Sambal Teri" loading="lazy">
+              <span class="tag">Sambal 75 g</span>
+            </div>
+            <div class="isi">
+              <h3>Sambal Teri</h3>
+              <p class="meta"><span>Bahan: Teri</span><span>75 g</span></p>
+              <div class="spice level-4" aria-label="Tingkat pedas: Sangat pedas">
+                <i></i><i></i><i></i><i></i>
+                <span>Sangat pedas</span>
+              </div>
+              <p class="desc">Teri renyah dalam sambal cabai merah yang gurih. Pas untuk semua orang.</p>
+              <div class="pair">
+                <b>Cocok dimakan dengan:</b>
+                <ul><li>Nasi putih hangat</li><li>Tahu &amp; tempe</li><li>Lalapan</li></ul>
+                <p>Tekstur renyah serasi dengan tahu dan tempe goreng.</p>
+              </div>
+              <div class="beli">
+                <span class="harga">Rp18.000</span>
+                <a href="https://wa.me/6282166689995?text=Halo%20Sambalicious%2C%20saya%20mau%20pesan%20Sambal%20Teri%20(75%20g)." target="_blank" rel="noopener">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Sambal Ayam Suir 100 g -->
+          <article class="card" data-ukuran="100" data-bahan="ayam" data-pedas="pedas">
+            <div class="foto">
+              <img src="ayamsuir.jpg" alt="Kemasan Sambal Ayam Suir" loading="lazy">
+              <span class="tag">Sambal 100 g</span>
+            </div>
+            <div class="isi">
+              <h3>Sambal Ayam Suir</h3>
+              <p class="meta"><span>Bahan: Ayam</span><span>100 g</span></p>
+              <div class="spice level-3" aria-label="Tingkat pedas: Pedas">
+                <i></i><i></i><i></i><i></i>
+                <span>Pedas</span>
+              </div>
+              <p class="desc">Suiran ayam gurih dimasak dengan cabai rawit, daun jeruk, dan bawang. Cocok jadi lauk utama.</p>
+              <div class="pair">
+                <b>Cocok dimakan dengan:</b>
+                <ul><li>Nasi putih hangat</li><li>Telur dadar</li><li>Lalapan</li></ul>
+                <p>Sudah berlauk ayam, jadi cukup dimakan dengan nasi hangat dan telur.</p>
+              </div>
+              <div class="beli">
+                <span class="harga">Rp25.000</span>
+                <a href="https://wa.me/6282166689995?text=Halo%20Sambalicious%2C%20saya%20mau%20pesan%20Sambal%20Ayam%20Suir%20(100%20g)." target="_blank" rel="noopener">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Sambal Cakalang 100 g -->
+          <article class="card" data-ukuran="100" data-bahan="cakalang" data-pedas="pedas">
+            <div class="foto">
+              <img src="cakalang.jpg" alt="Kemasan Sambal Cakalang" loading="lazy">
+              <span class="tag">Sambal 100 g</span>
+            </div>
+            <div class="isi">
+              <h3>Sambal Cakalang</h3>
+              <p class="meta"><span>Bahan: Cakalang</span><span>100 g</span></p>
+              <div class="spice level-3" aria-label="Tingkat pedas: Pedas">
+                <i></i><i></i><i></i><i></i>
+                <span>Pedas</span>
+              </div>
+              <p class="desc">Daging ikan cakalang suwir berpadu cabai rawit dan rempah. Gurih, harum, dan kaya rempah.</p>
+              <div class="pair">
+                <b>Cocok dimakan dengan:</b>
+                <ul><li>Nasi putih hangat</li><li>Singkong rebus</li><li>Lalapan</li></ul>
+                <p>Makan bersama nasi atau singkong rebus untuk menyeimbangkan pedasnya.</p>
+              </div>
+              <div class="beli">
+                <span class="harga">Rp30.000</span>
+                <a href="https://wa.me/6282166689995?text=Halo%20Sambalicious%2C%20saya%20mau%20pesan%20Sambal%20Cakalang%20(100%20g)." target="_blank" rel="noopener">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Sambal Cumi 100 g -->
+          <article class="card" data-ukuran="100" data-bahan="cumi" data-pedas="sedang">
+            <div class="foto">
+              <img src="cumi.jpg" alt="Kemasan Sambal Cumi" loading="lazy">
+              <span class="tag">Sambal 100 g</span>
+            </div>
+            <div class="isi">
+              <h3>Sambal Cumi</h3>
+              <p class="meta"><span>Bahan: Cumi</span><span>100 g</span></p>
+              <div class="spice level-2" aria-label="Tingkat pedas: Sedang">
+                <i></i><i></i><i></i><i></i>
+                <span>Sedang</span>
+              </div>
+              <p class="desc">Cumi segar ditumis dengan cabai rawit dan bawang putih. Gurih dan sedikit manis.</p>
+              <div class="pair">
+                <b>Cocok dimakan dengan:</b>
+                <ul><li>Nasi putih hangat</li><li>Telur dadar</li><li>Lalapan</li></ul>
+                <p>Rasa gurih laut paling pas dengan nasi hangat dan telur.</p>
+              </div>
+              <div class="beli">
+                <span class="harga">Rp28.000</span>
+                <a href="https://wa.me/6282166689995?text=Halo%20Sambalicious%2C%20saya%20mau%20pesan%20Sambal%20Cumi%20(100%20g)." target="_blank" rel="noopener">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. Sambal Teri 100 g -->
+          <article class="card" data-ukuran="100" data-bahan="teri" data-pedas="pedas">
+            <div class="foto">
+              <img src="teri.webp" alt="Kemasan Sambal Teri" loading="lazy">
+              <span class="tag">Sambal 100 g</span>
+            </div>
+            <div class="isi">
+              <h3>Sambal Teri</h3>
+              <p class="meta"><span>Bahan: Teri</span><span>100 g</span></p>
+              <div class="spice level-3" aria-label="Tingkat pedas: Pedas">
+                <i></i><i></i><i></i><i></i>
+                <span>Pedas</span>
+              </div>
+              <p class="desc">Teri renyah dalam sambal cabai merah yang gurih. Pas untuk semua orang.</p>
+              <div class="pair">
+                <b>Cocok dimakan dengan:</b>
+                <ul><li>Nasi putih hangat</li><li>Tahu &amp; tempe</li><li>Lalapan</li></ul>
+                <p>Tekstur renyah serasi dengan tahu dan tempe goreng.</p>
+              </div>
+              <div class="beli">
+                <span class="harga">Rp22.000</span>
+                <a href="https://wa.me/6282166689995?text=Halo%20Sambalicious%2C%20saya%20mau%20pesan%20Sambal%20Teri%20(100%20g)." target="_blank" rel="noopener">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 9. Sambal Ayam Suir 150 g -->
+          <article class="card" data-ukuran="150" data-bahan="ayam" data-pedas="sedang">
+            <div class="foto">
+              <img src="ayamsuir.jpg" alt="Kemasan Sambal Ayam Suir" loading="lazy">
+              <span class="tag">Sambal 150 g</span>
+            </div>
+            <div class="isi">
+              <h3>Sambal Ayam Suir</h3>
+              <p class="meta"><span>Bahan: Ayam</span><span>150 g</span></p>
+              <div class="spice level-2" aria-label="Tingkat pedas: Sedang">
+                <i></i><i></i><i></i><i></i>
+                <span>Sedang</span>
+              </div>
+              <p class="desc">Suiran ayam gurih dimasak dengan cabai rawit, daun jeruk, dan bawang. Cocok jadi lauk utama.</p>
+              <div class="pair">
+                <b>Cocok dimakan dengan:</b>
+                <ul><li>Nasi putih hangat</li><li>Telur dadar</li><li>Lalapan</li></ul>
+                <p>Sudah berlauk ayam, jadi cukup dimakan dengan nasi hangat dan telur.</p>
+              </div>
+              <div class="beli">
+                <span class="harga">Rp35.000</span>
+                <a href="https://wa.me/6282166689995?text=Halo%20Sambalicious%2C%20saya%20mau%20pesan%20Sambal%20Ayam%20Suir%20(150%20g)." target="_blank" rel="noopener">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10. Sambal Cakalang 150 g -->
+          <article class="card" data-ukuran="150" data-bahan="cakalang" data-pedas="sangat">
+            <div class="foto">
+              <img src="cakalang.jpg" alt="Kemasan Sambal Cakalang" loading="lazy">
+              <span class="tag">Sambal 150 g</span>
+            </div>
+            <div class="isi">
+              <h3>Sambal Cakalang</h3>
+              <p class="meta"><span>Bahan: Cakalang</span><span>150 g</span></p>
+              <div class="spice level-4" aria-label="Tingkat pedas: Sangat pedas">
+                <i></i><i></i><i></i><i></i>
+                <span>Sangat pedas</span>
+              </div>
+              <p class="desc">Daging ikan cakalang suwir berpadu cabai rawit dan rempah. Gurih, harum, dan kaya rempah.</p>
+              <div class="pair">
+                <b>Cocok dimakan dengan:</b>
+                <ul><li>Nasi putih hangat</li><li>Singkong rebus</li><li>Lalapan</li></ul>
+                <p>Makan bersama nasi atau singkong rebus untuk menyeimbangkan pedasnya.</p>
+              </div>
+              <div class="beli">
+                <span class="harga">Rp40.000</span>
+                <a href="https://wa.me/6282166689995?text=Halo%20Sambalicious%2C%20saya%20mau%20pesan%20Sambal%20Cakalang%20(150%20g)." target="_blank" rel="noopener">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 11. Sambal Cumi 150 g -->
+          <article class="card" data-ukuran="150" data-bahan="cumi" data-pedas="pedas">
+            <div class="foto">
+              <img src="cumi.jpg" alt="Kemasan Sambal Cumi" loading="lazy">
+              <span class="tag">Sambal 150 g</span>
+            </div>
+            <div class="isi">
+              <h3>Sambal Cumi</h3>
+              <p class="meta"><span>Bahan: Cumi</span><span>150 g</span></p>
+              <div class="spice level-3" aria-label="Tingkat pedas: Pedas">
+                <i></i><i></i><i></i><i></i>
+                <span>Pedas</span>
+              </div>
+              <p class="desc">Cumi segar ditumis dengan cabai rawit dan bawang putih. Gurih dan sedikit manis.</p>
+              <div class="pair">
+                <b>Cocok dimakan dengan:</b>
+                <ul><li>Nasi putih hangat</li><li>Telur dadar</li><li>Lalapan</li></ul>
+                <p>Rasa gurih laut paling pas dengan nasi hangat dan telur.</p>
+              </div>
+              <div class="beli">
+                <span class="harga">Rp38.000</span>
+                <a href="https://wa.me/6282166689995?text=Halo%20Sambalicious%2C%20saya%20mau%20pesan%20Sambal%20Cumi%20(150%20g)." target="_blank" rel="noopener">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 12. Sambal Teri 150 g -->
+          <article class="card" data-ukuran="150" data-bahan="teri" data-pedas="sedang">
+            <div class="foto">
+              <img src="teri.webp" alt="Kemasan Sambal Teri" loading="lazy">
+              <span class="tag">Sambal 150 g</span>
+            </div>
+            <div class="isi">
+              <h3>Sambal Teri</h3>
+              <p class="meta"><span>Bahan: Teri</span><span>150 g</span></p>
+              <div class="spice level-2" aria-label="Tingkat pedas: Sedang">
+                <i></i><i></i><i></i><i></i>
+                <span>Sedang</span>
+              </div>
+              <p class="desc">Teri renyah dalam sambal cabai merah yang gurih. Pas untuk semua orang.</p>
+              <div class="pair">
+                <b>Cocok dimakan dengan:</b>
+                <ul><li>Nasi putih hangat</li><li>Tahu &amp; tempe</li><li>Lalapan</li></ul>
+                <p>Tekstur renyah serasi dengan tahu dan tempe goreng.</p>
+              </div>
+              <div class="beli">
+                <span class="harga">Rp32.000</span>
+                <a href="https://wa.me/6282166689995?text=Halo%20Sambalicious%2C%20saya%20mau%20pesan%20Sambal%20Teri%20(150%20g)." target="_blank" rel="noopener">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 13. Sambal Ayam Suir 200 g -->
+          <article class="card" data-ukuran="200" data-bahan="ayam" data-pedas="sangat">
+            <div class="foto">
+              <img src="ayamsuir.jpg" alt="Kemasan Sambal Ayam Suir" loading="lazy">
+              <span class="tag">Sambal 200 g</span>
+            </div>
+            <div class="isi">
+              <h3>Sambal Ayam Suir</h3>
+              <p class="meta"><span>Bahan: Ayam</span><span>200 g</span></p>
+              <div class="spice level-4" aria-label="Tingkat pedas: Sangat pedas">
+                <i></i><i></i><i></i><i></i>
+                <span>Sangat pedas</span>
+              </div>
+              <p class="desc">Suiran ayam gurih dimasak dengan cabai rawit, daun jeruk, dan bawang. Cocok jadi lauk utama.</p>
+              <div class="pair">
+                <b>Cocok dimakan dengan:</b>
+                <ul><li>Nasi putih hangat</li><li>Telur dadar</li><li>Lalapan</li></ul>
+                <p>Sudah berlauk ayam, jadi cukup dimakan dengan nasi hangat dan telur.</p>
+              </div>
+              <div class="beli">
+                <span class="harga">Rp45.000</span>
+                <a href="https://wa.me/6282166689995?text=Halo%20Sambalicious%2C%20saya%20mau%20pesan%20Sambal%20Ayam%20Suir%20(200%20g)." target="_blank" rel="noopener">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 14. Sambal Cakalang 200 g -->
+          <article class="card" data-ukuran="200" data-bahan="cakalang" data-pedas="pedas">
+            <div class="foto">
+              <img src="cakalang.jpg" alt="Kemasan Sambal Cakalang" loading="lazy">
+              <span class="tag">Sambal 200 g</span>
+            </div>
+            <div class="isi">
+              <h3>Sambal Cakalang</h3>
+              <p class="meta"><span>Bahan: Cakalang</span><span>200 g</span></p>
+              <div class="spice level-3" aria-label="Tingkat pedas: Pedas">
+                <i></i><i></i><i></i><i></i>
+                <span>Pedas</span>
+              </div>
+              <p class="desc">Daging ikan cakalang suwir berpadu cabai rawit dan rempah. Gurih, harum, dan kaya rempah.</p>
+              <div class="pair">
+                <b>Cocok dimakan dengan:</b>
+                <ul><li>Nasi putih hangat</li><li>Singkong rebus</li><li>Lalapan</li></ul>
+                <p>Makan bersama nasi atau singkong rebus untuk menyeimbangkan pedasnya.</p>
+              </div>
+              <div class="beli">
+                <span class="harga">Rp52.000</span>
+                <a href="https://wa.me/6282166689995?text=Halo%20Sambalicious%2C%20saya%20mau%20pesan%20Sambal%20Cakalang%20(200%20g)." target="_blank" rel="noopener">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 15. Sambal Cumi 200 g -->
+          <article class="card" data-ukuran="200" data-bahan="cumi" data-pedas="sangat">
+            <div class="foto">
+              <img src="cumi.jpg" alt="Kemasan Sambal Cumi" loading="lazy">
+              <span class="tag">Sambal 200 g</span>
+            </div>
+            <div class="isi">
+              <h3>Sambal Cumi</h3>
+              <p class="meta"><span>Bahan: Cumi</span><span>200 g</span></p>
+              <div class="spice level-4" aria-label="Tingkat pedas: Sangat pedas">
+                <i></i><i></i><i></i><i></i>
+                <span>Sangat pedas</span>
+              </div>
+              <p class="desc">Cumi segar ditumis dengan cabai rawit dan bawang putih. Gurih dan sedikit manis.</p>
+              <div class="pair">
+                <b>Cocok dimakan dengan:</b>
+                <ul><li>Nasi putih hangat</li><li>Telur dadar</li><li>Lalapan</li></ul>
+                <p>Rasa gurih laut paling pas dengan nasi hangat dan telur.</p>
+              </div>
+              <div class="beli">
+                <span class="harga">Rp48.000</span>
+                <a href="https://wa.me/6282166689995?text=Halo%20Sambalicious%2C%20saya%20mau%20pesan%20Sambal%20Cumi%20(200%20g)." target="_blank" rel="noopener">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 16. Sambal Teri 200 g -->
+          <article class="card" data-ukuran="200" data-bahan="teri" data-pedas="pedas">
+            <div class="foto">
+              <img src="teri.webp" alt="Kemasan Sambal Teri" loading="lazy">
+              <span class="tag">Sambal 200 g</span>
+            </div>
+            <div class="isi">
+              <h3>Sambal Teri</h3>
+              <p class="meta"><span>Bahan: Teri</span><span>200 g</span></p>
+              <div class="spice level-3" aria-label="Tingkat pedas: Pedas">
+                <i></i><i></i><i></i><i></i>
+                <span>Pedas</span>
+              </div>
+              <p class="desc">Teri renyah dalam sambal cabai merah yang gurih. Pas untuk semua orang.</p>
+              <div class="pair">
+                <b>Cocok dimakan dengan:</b>
+                <ul><li>Nasi putih hangat</li><li>Tahu &amp; tempe</li><li>Lalapan</li></ul>
+                <p>Tekstur renyah serasi dengan tahu dan tempe goreng.</p>
+              </div>
+              <div class="beli">
+                <span class="harga">Rp40.000</span>
+                <a href="https://wa.me/6282166689995?text=Halo%20Sambalicious%2C%20saya%20mau%20pesan%20Sambal%20Teri%20(200%20g)." target="_blank" rel="noopener">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- ========== KENAPA KAMI ========== -->
+  <section id="kenapa" class="kenapa">
+    <div class="wrap">
+      <h2 class="judul">Kenapa <span>Sambalicious?</span></h2>
+      <div class="fitur">
+        <div class="f-card f1c">
+          <div class="icon-circle" style="color:#E63312">
+            <i data-lucide="cooking-pot" aria-hidden="true"></i>
+          </div>
+          <h3>Rumahan Banget</h3>
+          <p>Dimasak sendiri dalam batch kecil supaya rasanya selalu segar dan konsisten.</p>
+        </div>
+        <div class="f-card f2c">
+          <div class="icon-circle" style="color:#2E7D32">
+            <i data-lucide="leaf" aria-hidden="true"></i>
+          </div>
+          <h3>Tanpa Pengawet Buatan</h3>
+          <p>Bahan alami pilihan: cabai, bawang, rempah, dan lauk segar tanpa campuran aneh.</p>
+        </div>
+        <div class="f-card f3c">
+          <div class="icon-circle" style="color:#E8590C">
+            <i data-lucide="flame" aria-hidden="true"></i>
+          </div>
+          <h3>Banyak Level Pedas</h3>
+          <p>Dari sedang untuk semua orang sampai sangat pedas untuk pecinta pedas sejati.</p>
+        </div>
+        <div class="f-card f4c">
+          <div class="icon-circle" style="color:#1D4ED8">
+            <i data-lucide="utensils" aria-hidden="true"></i>
+          </div>
+          <h3>Ada Saran Pendamping</h3>
+          <p>Setiap produk punya rekomendasi makanan yang paling cocok, jadi tidak bingung.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CARA PESAN ========== -->
+  <section id="cara-pesan" class="cara">
+    <div class="wrap">
+      <h2 class="judul">Cara <span>Pesan</span></h2>
+      <ol class="langkah">
+        <li><b>1</b><h3>Pilih produk</h3><p>Jelajahi katalog dan gunakan filter sesuai selera.</p></li>
+        <li><b>2</b><h3>Tekan "Pesan"</h3><p>Pesan otomatis terisi dan terbuka di WhatsApp.</p></li>
+        <li><b>3</b><h3>Konfirmasi</h3><p>Kirim pesan, lalu kami bantu hitung total dan ongkos kirim.</p></li>
+        <li><b>4</b><h3>Sambal datang!</h3><p>Terima pesanan, buka kemasan, dan siapkan nasi hangat.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <p class="logo">Sambal<span>icious</span></p>
+        <p>Sambal rumahan dengan rasa besar, dibuat fresh dalam batch kecil tanpa pengawet buatan.</p>
+        <div class="footer-badges" aria-label="Keunggulan Sambalicious">
+          <span><i data-lucide="leaf" aria-hidden="true"></i> Bahan pilihan</span>
+          <span><i data-lucide="flame" aria-hidden="true"></i> Pedas nagih</span>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h2>Jelajahi</h2>
+        <nav aria-label="Menu footer">
+          <a href="#katalog">Katalog Sambal</a>
+          <a href="#kenapa">Kenapa Kami</a>
+          <a href="#cara-pesan">Cara Pesan</a>
+        </nav>
+      </div>
+
+      <div class="footer-cta">
+        <span class="footer-label">Siap makan pedas?</span>
+        <h2>Pilih sambal favoritmu sekarang!</h2>
+        <p>Hubungi kami untuk konsultasi rasa, ukuran, dan pengiriman.</p>
+        <a class="footer-btn" href="https://wa.me/6282166689995?text=Halo%20Sambalicious%2C%20saya%20mau%20tanya%20tentang%20produk%20sambal." target="_blank" rel="noopener">
+          <i data-lucide="message-circle" aria-hidden="true"></i>
+          Pesan via WhatsApp
+        </a>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p class="copy">© 2026 Sambalicious. Dibuat dengan cinta dan cabai.</p>
+      <a href="#home">Kembali ke atas <i data-lucide="arrow-up" aria-hidden="true"></i></a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+
+</body>
+</html>
